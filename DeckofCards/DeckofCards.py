@@ -1,3 +1,5 @@
+#Gabriel Ranola
+#CIS 261 DeckofCards 02/11/26
 
 import random
 
